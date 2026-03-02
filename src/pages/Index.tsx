@@ -43,7 +43,7 @@ export default function Index() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/destinations">
               <Button size="lg" className="text-base px-8 bg-primary hover:bg-primary/90">
-                Jelajahi Destinasi
+                Produk Kami
               </Button>
             </Link>
             <Link to="/register">
@@ -116,8 +116,8 @@ export default function Index() {
       {/* Destinations preview */}
       <section className="py-20 bg-secondary">
         <div className="container mx-auto px-4">
-          <h2 className="font-display text-3xl md:text-4xl font-bold text-center mb-4">Destinasi Populer</h2>
-          <p className="text-muted-foreground text-center mb-12 max-w-lg mx-auto">Destinasi favorit yang paling banyak dikunjungi oleh wisatawan</p>
+          <h2 className="font-display text-3xl md:text-4xl font-bold text-center mb-4">Produk Kami</h2>
+          <p className="text-muted-foreground text-center mb-12 max-w-lg mx-auto">Produk yang diminati wisatawan</p>
           <div className="grid md:grid-cols-3 gap-6">
             {destinations.map((d) => (
               <div key={d.name} className="group rounded-xl overflow-hidden bg-card shadow-sm hover:shadow-lg transition-all">
